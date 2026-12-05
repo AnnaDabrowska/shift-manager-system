@@ -1,0 +1,1 @@
+Shift Manager System is an application designed to streamline employee shift scheduling in restaurants. It helps managers create work rosters, assign staff to specific roles (such as waiters, bartenders, and kitchen crew), track employee availability, and avoid scheduling conflicts.
